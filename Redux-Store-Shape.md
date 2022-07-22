@@ -12,7 +12,7 @@ store = {
             },
             images: {normalizedImageData}
         },
-        optionalOrderedList: []
+        orderedSpotsList: []
     }
     bookings: {
         bookingId: {
