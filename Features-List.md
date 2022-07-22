@@ -5,7 +5,7 @@
 - Update spot information (Update)
 - Delete a spot (Delete)
 
-## 2. Review
+## 2. Reviews
 
 - Read reviews for a spot (Read)
 - Write a review for a spot (Create)
