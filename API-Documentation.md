@@ -1,4 +1,4 @@
-# `JAir BnB`
+# Jair BnB
 
 ## API Documentation
 
