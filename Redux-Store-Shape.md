@@ -7,7 +7,13 @@ store = {
             images: {normalizedImageData}
         },
         orderedSpotsList: []
-    }
+    },
+    selectedSpot: {
+         spotId: {
+            spotData,
+            images: {normalizedImageData}
+        }
+    },
     bookings: {
         bookingId: {
             bookingData,
