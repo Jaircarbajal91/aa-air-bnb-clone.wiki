@@ -6,13 +6,13 @@ store = {
             spotData,
             images: {normalizedImageData}
         },
-        orderedSpotsList: []
-    },
-    selectedSpot: {
+        orderedSpotsList: [],
+        selectedSpot: {
          spotId: {
             spotData,
             images: {normalizedImageData}
         }
+      },
     },
     bookings: {
         bookingId: {
