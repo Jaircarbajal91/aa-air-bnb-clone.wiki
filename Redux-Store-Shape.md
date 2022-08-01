@@ -1,24 +1,73 @@
 ```js
 store = {
-    session: {},
+    session: {
+         user: {
+            id,
+            firstName,
+            lastName,
+            username,
+            email,
+         },
+    },
     spots: {
         spotId: {
-            spotData,
+            id,
+            city,
+            country,
+            createdAt,
+            description,
+            lat,
+            lng,
+            name,
+            ownerId,
+            previewImage,
+            price,
+            state,
+            updatedAt,
             images: {normalizedImageData}
         },
-        orderedSpotsList: [],
+        orderedSpotsList: [{spot1}, {spot2}, {spot3}],
         selectedSpot: {
-         spotId: {
-            spotData,
-            images: {normalizedImageData}
+          spotId: {
+             id,
+             city,
+             country,
+             createdAt,
+             description,
+             lat,
+             lng,
+             name,
+             ownerId,
+             previewImage,
+             price,
+             state,
+             updatedAt,
         }
       },
     },
     bookings: {
         bookingId: {
-            bookingData,
-            user: {userData of user that booked}.
-            spot: {spotData for the booking}
+            id,
+            endDate,
+            startDate,
+            spotId,
+            createdAt,
+            updatedAt,
+            Spot: {
+                id,
+                city,
+                country,
+                createdAt,
+                description,
+                lat,
+                lng,
+                name,
+                ownerId,
+                previewImage,
+                price,
+                state,
+                updatedAt,
+            }
         },
         orderedBookingList: []
     }
