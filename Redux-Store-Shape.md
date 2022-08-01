@@ -69,7 +69,7 @@ store = {
                 updatedAt,
             }
         },
-        orderedBookingList: []
+        orderedBookingList: [{booking1}, {booking2}, {booking3}]
     }
 }
 ```
